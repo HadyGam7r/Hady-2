@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد رأفت - المنغولي</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        .slide {
+            display: none;
+            height: 100vh;
+            width: 100vw;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .active { display: block; }
+
+        /* طبقة تظليل للصورة */
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding-top: 50px;
+            color: white;
+        }
+
+        h1 {
+            font-size: 5rem;
+            margin: 0;
+            color: #000;
+            -webkit-text-stroke: 2px #fff; /* حدود بيضاء لجعل النص الأسود واضحاً */
+            text-shadow: 3px 3px 0px #fff;
+            font-weight: 900;
+        }
+
+        .description {
+            margin-top: 20px;
+            font-size: 2rem;
+            color: #00ff88; /* اللون الأخضر الزمردي */
+            font-weight: bold;
+            line-height: 1.5;
+            max-width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .footer-nav {
+            position: absolute;
+            bottom: 50px;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            cursor: pointer;
+            border: 4px solid #000;
+            transition: 0.3s;
+        }
+
+        .btn-prev {
+            background-color: #000;
+            color: #fff;
+        }
+
+        .btn-next {
+            background-color: #00ff88;
+            color: #000;
+        }
+
+        button:hover { transform: scale(1.1); }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الصفحة 1 -->
+    <div class="slide active" style="background-image: url('IMG_20241229_162137.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1>أحمد رأفت</h1>
+            <p class="description">  الأسطورة في عالم الكسل،<br>  احمد هو شاب عمره 14 عاما من مصر يعيش بسلطنة عمان بالبريمي في صعراء اسمه الحقيقي احمد رأفت محمد سليم يلقب ب المرفوس: .</p>
+        </div>
+    </div>
+
+    <!-- الصفحة 2 -->
+    <div class="slide" style="background-image: url('IMG_20250506_141435.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1>أحمد رأفت</h1>
+            <p class="description">كما ترون على وجهه الصدمة والخوف والضعف<br>والبكمنة والعلوقية.</p>
+        </div>
+    </div>
+
+    <!-- الصفحة 3 -->
+    <div class="slide" style="background-image: url('IMG_20251010_200737.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1>أحمد رأفت</h1>
+            <p class="description">إنه مصور نصف وجهه كالغامض أمام الخضروات<br>يحسب نفسه الفخامة.</p>
+        </div>
+    </div>
+
+    <!-- الصفحة 4 -->
+    <div class="slide" style="background-image: url('IMG_20251106_210709.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1>أحمد رأفت</h1>
+            <p class="description">جالس بمطعم وما معه غير ريال وماسك الجوال كأنه رجل أعمال<br>وهو حتى داتا ما عنده ومصدوم.</p>
+        </div>
+    </div>
+
+    <div class="footer-nav">
+        <button class="btn-prev" onclick="changeSlide(-1)">السابق</button>
+        <button class="btn-next" onclick="changeSlide(1)">التالي</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+
+        function changeSlide(direction) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide += direction;
+
+            if (currentSlide >= slides.length) {
+                currentSlide = 0; // العودة للبداية
+            } else if (currentSlide < 0) {
+                currentSlide = slides.length - 1; // الذهاب للأخير
+            }
+
+            slides[currentSlide].classList.add('active');
+        }
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد رأفت - الأسطورة</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        .slide {
+            display: none;
+            height: 100vh;
+            width: 100vw;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .active { display: block; }
+
+        /* طبقة تظليل للصورة */
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding-top: 50px;
+            color: white;
+        }
+
+        h1 {
+            font-size: 5rem;
+            margin: 0;
+            color: #000;
+            -webkit-text-stroke: 2px #fff; /* حدود بيضاء لجعل النص الأسود واضحاً */
+            text-shadow: 3px 3px 0px #fff;
+            font-weight: 900;
+        }
+
+        .description {
+            margin-top: 20px;
+            font-size: 2rem;
+            color: #00ff88; /* اللون الأخضر الزمردي */
+            font-weight: bold;
+            line-height: 1.5;
+            max-width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .footer-nav {
+            position: absolute;
+            bottom: 50px;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            cursor: pointer;
+            border: 4px solid #000;
+            transition: 0.3s;
+        }
+
+        .btn-prev {
+            background-color: #000;
+            color: #fff;
+        }
+
+        .btn-next {
+            background-color: #00ff88;
+            color: #000;
+        }
+
+        button:hover { transform: scale(1.1); }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الصفحة 1 -->
+    <div class="slide active" style="background-image: url('IMG_20241229_162137.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1>أحمد رأفت</h1>
+            <p class="description">بداية رحلة الأسطورة في عالم الكسل،<br>نظرة مليئة بالأمل المزيف.</p>
+        </div>
+    </div>
+
+    <!-- الصفحة 2 -->
+    <div class="slide" style="background-image: url('IMG_20250506_141435.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1>أحمد رأفت</h1>
+            <p class="description">كما ترون على وجهه الصدمة والخوف والضعف<br>والبكمنة والعلوقية.</p>
+        </div>
+    </div>
+
+    <!-- الصفحة 3 -->
+    <div class="slide" style="background-image: url('IMG_20251010_200737.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1>أحمد رأفت</h1>
+            <p class="description">إنه مصور نصف وجهه كالغامض أمام الخضروات<br>يحسب نفسه الفخامة.</p>
+        </div>
+    </div>
+
+    <!-- الصفحة 4 -->
+    <div class="slide" style="background-image: url('IMG_20251106_210709.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1>أحمد رأفت</h1>
+            <p class="description">جالس بمطعم وما معه غير ريال وماسك الجوال كأنه رجل أعمال<br>وهو حتى داتا ما عنده ومصدوم.</p>
+        </div>
+    </div>
+
+    <div class="footer-nav">
+        <button class="btn-prev" onclick="changeSlide(-1)">السابق</button>
+        <button class="btn-next" onclick="changeSlide(1)">التالي</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+
+        function changeSlide(direction) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide += direction;
+
+            if (currentSlide >= slides.length) {
+                currentSlide = 0; // العودة للبداية
+            } else if (currentSlide < 0) {
+                currentSlide = slides.length - 1; // الذهاب للأخير
+            }
+
+            slides[currentSlide].classList.add('active');
+        }
+    </script>
+</body>
+</html>
